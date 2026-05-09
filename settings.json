@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "beauty123.aternos.me",
-    "port": 55900,
+    "ip": "fn1.moradosolution.in",
+    "port": 19162,
     "version": "1.20.1",
     "try-creative": false
   },
